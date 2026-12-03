@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <linearGradient id="af-bg" x1="0" y1="0" x2="512" y2="512" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#312e81"/>
+      <stop offset="52%" stop-color="#4338ca"/>
+      <stop offset="100%" stop-color="#6366f1"/>
+    </linearGradient>
+    <linearGradient id="af-accent" x1="128" y1="128" x2="384" y2="384" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#e0e7ff"/>
+      <stop offset="100%" stop-color="#ffffff"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#af-bg)"/>
+  <rect x="28" y="28" width="456" height="456" rx="92" stroke="#ffffff" stroke-opacity="0.18" stroke-width="4"/>
+  <!-- Stylized scheduler queue & wave bars -->
+  <rect x="120" y="148" width="272" height="44" rx="14" fill="url(#af-accent)" fill-opacity="0.95"/>
+  <rect x="120" y="234" width="208" height="44" rx="14" fill="url(#af-accent)" fill-opacity="0.78"/>
+  <rect x="120" y="320" width="144" height="44" rx="14" fill="url(#af-accent)" fill-opacity="0.60"/>
+  <circle cx="364" cy="256" r="24" fill="#a5b4fc"/>
+  <circle cx="316" cy="342" r="24" fill="#c7d2fe"/>
+  <path d="M364 318v48M340 342h48" stroke="#e0e7ff" stroke-width="10" stroke-linecap="round" opacity="0.9"/>
+</svg>

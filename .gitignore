@@ -1,0 +1,11 @@
+node_modules
+dist
+dev-dist
+.env
+.env.local
+*.apk
+*.aab
+android/app/build/
+android/.gradle/
+android/local.properties
+.DS_Store

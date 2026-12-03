@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">AURAFLOW</string>
+    <string name="title_activity_main">AURAFLOW</string>
+    <string name="package_name">com.auraflow.bgmanager</string>
+    <string name="custom_url_scheme">com.auraflow.bgmanager</string>
+</resources>
